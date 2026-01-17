@@ -1,0 +1,2 @@
+# Welcome to the Polytoria3PT wiki!
+The Polytoria 3rd Party Tool wiki intends on documenting tools on separate websites / apps [such as discord]. The wiki is NOT affiliated with Polytoria staff directly and the wiki is a separate entity meant to compliment the services provided by Polytoria.
